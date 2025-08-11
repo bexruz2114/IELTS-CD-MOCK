@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #051023;
+    box-sizing: border-box;
+    height: 60px;
+}
+
+.logo img {
+    display: flex;
+    align-items: center;
+    width: 100px;
+}
+
+.logo-text {
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 1.1;
+    color: white;
+    user-select: none;
+}
+
+.logo-text .cdi {
+    color: #00b16a;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-block;
+    margin-right: 5px;
+}
+
+.timer {
+    font-size: 30px;
+    user-select: none;
+    margin-right: -800px;
+}
+
+.timer .minutes {
+    color: #00b16a;
+    font-weight: bold;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Toggle switch styles */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 55px;
+    height: 28px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: #ccc;
+    border-radius: 28px;
+    transition: 0.4s;
+
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 22px;
+    width: 22px;
+    left: 3px;
+    bottom: 3px;
+    background-color: #051023;
+    border-radius: 50%;
+    transition: 0.4s;
+    box-shadow: 0 0 0 3px white;
+}
+
+input:checked+.slider {
+    background-color: #00b16a;
+}
+
+input:checked+.slider:before {
+    transform: translateX(27px);
+}
+
+/* Icon buttons (bell, menu) */
+.icon-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
+
+.icon-btn svg {
+    fill: white;
+    width: 28px;
+    height: 28px;
+    user-select: none;
+}
+
+#tg {
+    margin-right: 80px;
+    margin-left: 10px;
+}
+.left1{
+margin-top: 20px;
+width: 916;
+left: 35px;
+border-radius: 20px;
+border: 1px solid black;
+opacity: 1;
+
+}
+.left1{
+    margin-top: 20px;
+width: 916;
+left: 35px;
+border-radius: 20px;
+border: 1px solid black;
+opacity: 1;
+}
+.left p{
+font-size: 18px;
+font-family: Arial, Helvetica, sans-serif;
+margin-left: 20px;
+}
+.left h2{
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+.question-box {
+  max-width: 700px;
+  background: #fff;
+  padding: 25px 30px;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+p {
+  margin-bottom: 10px;
+}
+.selected {
+  padding: 10px;
+  margin-top: 20px;
+}
+.right1{
+        margin-top: 20px;
+width: 916;
+left: 35px;
+border-radius: 20px;
+border: 1px solid black;
+opacity: 1;
+margin-left: 10px;
+}
+.section3{
+    display: flex;
+    justify-content: center;
+}
+input[type="text"] {
+  width: 100px;
+  padding: 4px;
+  margin: 0 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.footer-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f9fbe9;
+    padding: 10px 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 4px rgba(0,0,0,0.1);
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.nav-btn {
+    background: #00b050;
+    color: rgb(0, 0, 0);
+    border: none;
+    font-size: 20px;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+.part {
+    margin: 10px 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.pages a {
+    background: #00b050;
+    color: rgb(0, 0, 0);
+    padding: 3px 6px;
+    border-radius: 3px;
+    font-size: 14px;
+    margin-right: 3px;
+    text-decoration: none;
+}
+
+.pages a.active {
+    background: #009640;
+}
+
+.light {
+    color: #999;
+}
+
+@media (max-width:720px) {
+  .passage-panel { padding: 10px; border-radius: 14px; }
+  .pills { gap: 4px; }
+  .pill { min-width: 20px; height: 20px; font-size: 11px; border-radius: 5px; padding: 0 5px; }
+  .arrow { width: 30px; height: 30px; min-width: 30px; }
+}
+
